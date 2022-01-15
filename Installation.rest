@@ -1,7 +1,3 @@
-============
-Installation
-============
-
 Install the Aruba Networks Add-on for Splunk
 ==================================
 - Get the Aruba Networks Add-on for Splunk by downloading it from `Splunkbase`_ or browsing to it using the app browser within Splunk Web.
